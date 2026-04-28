@@ -1,0 +1,13 @@
+{
+    "java.project.sourcePaths": [
+        "lib",
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib\\itextpdf-5.5.13.3.jar",
+        "c:\\Users\\Win11\\Downloads\\ERP_System-F\\lib\\jfreechart-1.0.19.jar",
+        "c:\\Users\\Win11\\Downloads\\ERP_System-F\\lib\\jcommon-1.0.23.jar",
+        "c:\\Users\\Win11\\Downloads\\ERP_System-F\\lib\\mysql-connector-j-9.6.0.jar"
+    ]
+}
